@@ -90,4 +90,5 @@
 | Windows 11 (24H2)                                      | Germanium         |   24H2  | 26100.1617        |  01/10/2024  | Windows 11 (24H2)                                        |
 | Windows 11 (25H2)                                      |                   |   25H2  | 26200             |  30/09/2025  | Windows 11 (25H2)                                        |
 | Windows 11 (26H1)                                      | Bromine           |   26H1  | 28000             |  10/02/2026  | Windows 11 (26H1)                                        |
+| Windows 11 (26H2)                                      |                   |   26H2  | 26300             |  21/10/2026  | Windows 11 (26H2)                                        |
 
