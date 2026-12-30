@@ -28,7 +28,7 @@
 | MS-DOS 5.00                                            | Lifeboat          | 5.00    | 5.00              | 11/06/1991   | Microsoft MS-DOS 5.00                                    |
 | MS-DOS 6.00                                            | Astro             | 6.00    | 6.00              | 29/07/1992   | Microsoft MS-DOS 6.00                                    |
 | MS-DOS 6.20                                            | Elroy             | 6.20    | 6.20              | N/A          | Microsoft MS-DOS 6.20                                    |
-| MS-DOS 6.21                                            |                   | 6.21    | 6.21              | N/A          | Microsoft MS-DOS 6.21                                    |
+| MS-DOS 6.21                                            |                   | 6.21    | 6.21              | 10/03/1994   | Microsoft MS-DOS 6.21                                    |
 | MS-DOS 6.22                                            | Bambi             | 6.22    | 6.22              | N/A          | Microsoft MS-DOS 6.22                                    |
 | MS-DOS 7.00                                            | Evanston, Chico   | 7.00    | 7.00              | N/A          | Microsoft MS-DOS 7.00 (Part of Windows 95 RTM and OSR1)  |
 | MS-DOS 7.10                                            | Felix             | 7.10    | 7.10              | N/A          | Microsoft MS-DOS 7.10 (Part of 95 OSR2,OSR2.5, 98, 98SE) |
