@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/MSDOS/Logo.png" alt="MS-DOS logo" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/MSDOS/Logo.jpg" alt="MS-DOS logo" />
 </p>
 
 | Name                                                   | Codename          | Version | Build Number      | Release Date | Release Name                                             |
