@@ -17,6 +17,7 @@
 | Xbox Series X                                          | Anaconda/Starkville| Series X| N/A              |  10/11/2020  | Xbox Series X                                            |
 | Xbox Series S Refresh                                  | Ellewood          | Series S| N/A               |  15/10/2024  | Xbox Series S Refresh                                    |
 | Xbox Series X Refresh                                  | Brooklin          | Series X| N/A               |  15/10/2024  | Xbox Series X Refresh                                    |
+| Xbox Series X25 Limited Edition                        | N/A               | Series X| N/A               |  13/11/2026  | Xbox Series X25 Limited Edition                          |
 
 # **Accessories**
 
@@ -25,6 +26,7 @@
 | The Duke Controller                                    | Duke              | N/A     | N/A               |  15/11/2001  | The Duke Controller                                      |
 | Xbox Controller S                                      | Akebono           | N/A     | N/A               |  14/03/2002  | Xbox Controller S                                        |
 | Xbox Kinect                                            | Natal             | V1      | N/A               |  10/11/2010  | Xbox Kinect                                              |
+| Xbox Wireless Controller X25 Special Edition           | N/A               | N/A     | N/A               |  20/10/2026  | Xbox Wireless Controller X25 Special Edition             |
 
 # Xbox / Kinect / Game Accessories
 
