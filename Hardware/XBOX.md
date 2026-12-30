@@ -35,6 +35,9 @@
 | Xbox Adaptive Controller                               | N/A               | N/A     | N/A               |  28/09/2018   | Xbox Adaptive Controller                                  |
 | Xbox Wireless Adapter for Windows                      | N/A               | N/A     | N/A               |  12/11/2015   | Xbox Wireless Adapter for Windows                         |
 | Xbox Elite Wireless Controller                         | N/A               | N/A     | N/A               |  27/10/2015   | Xbox Elite Wireless Controller                            |
+| Xbox Wireless Headset                                  | N/A               | N/A     | N/A               |  16/03/2021   | Xbox Wireless Headset                                      |
+| Xbox Elite Wireless Controller Series 2 - Core         | N/A               | N/A     | N/A               |  21/09/2022   | Xbox Elite Wireless Controller Series 2 - Core             |
+| Xbox Nano Controller                                   | N/A               | N/A     | N/A               |  04/11/2026   | Xbox Nano Controller                                       |
 | Kinect for Xbox 360                                    | Natal             | V1      | N/A               |  10/11/2010   | Kinect for Xbox 360                                       |
 | Kinect for Xbox One                                    | N/A               | V2      | N/A               |  04/11/2013   | Kinect for Xbox One                                       |
 | Microsoft RoundTable                                    | N/A               | N/A     | N/A               |  01/03/2007   | Microsoft RoundTable                                       |

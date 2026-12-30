@@ -103,4 +103,5 @@
 
 | Name                                                   | Codename          | Version | Build Number      | Release Date | Release Name                                             |
 | :----------------------------------------------------- | :---------------: | :-----: | :---------------: | -----------: | :------------------------------------------------------- |
-| Surface Thunderbolt 4 Dock                             | Linares           | TB4 Dock| N/A               |  N/A         | Surface Thunderbolt 4 Dock                               |
+| Surface Thunderbolt 4 Dock                             | Linares           | TB4 Dock| N/A               |  05/04/2023  | Surface Thunderbolt 4 Dock                               |
+| Surface USB4 Dock                                      |                   | USB4 Dock| N/A              |  18/02/2025  | Surface USB4 Dock                                        |
