@@ -27,6 +27,9 @@
 | Surface Pro 9 (Intel)                                  | BirchWay          | 9       | N/A               |  12/10/2022  | Surface Pro 9 (Intel)                                    |
 | Surface Pro 10                                         |                   | 10      | N/A               |  09/04/2024  | Surface Pro 10                                           |
 | Surface Pro (11th generation)                          |                   | 11      | N/A               |  18/06/2024  | Surface Pro (11th generation)                            |
+| Surface Pro, 12-inch                                   |                   | X Plus      | N/A         |  06/05/2025  | Surface Pro, 12-inch                                     |
+| Surface Pro, 13-inch                                   |                   | X2 Elite/Plus| N/A        |  16/06/2026  | Surface Pro, 13-inch                                     |
+| Surface Pro, 12-inch (2nd Edition)                     |                   | X2 Plus     | N/A         |  23/09/2026  | Surface Pro, 12-inch (2nd Edition)                       |
 
 
 
@@ -68,6 +71,10 @@
 | Surface Laptop Studio 2                                | Elmer/Ersa        | Studio 2| N/A               |  03/10/2023  | Surface Laptop Studio 2                                  |
 | Surface Laptop 6                                       |                   | Laptop 6| N/A               |  09/04/2024  | Surface Laptop 6                                         |
 | Surface Laptop 7                                       | Big Rock          | Laptop 7| N/A               |  18/06/2024  | Surface Laptop 7                                         |
+| Surface Laptop, 13-inch                                |                   | X Plus      | N/A         |  06/05/2025  | Surface Laptop, 13-inch                                  |
+| Surface Laptop, 13.8-inch                              |                   | X2 Elite/Plus| N/A        |  16/06/2026  | Surface Laptop, 13.8-inch                                |
+| Surface Laptop, 15-inch                                |                   | X2 Elite/Plus| N/A        |  16/06/2026  | Surface Laptop, 15-inch                                  |
+| Surface Laptop, 13-inch (2nd Edition)                  |                   | X2 Plus     | N/A         |  23/09/2026  | Surface Laptop, 13-inch (2nd Edition)                    |
 
 # **Surface Duo**
 
