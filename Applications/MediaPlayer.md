@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/MediaPlayer/Logo.png" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/MediaPlayer/Logo.png" alt="Windows Media Player logo" />
 </p>
 
 ## Windows Media Player Build Numbers

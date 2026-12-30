@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Windows/WindowsPhone.png" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Windows/WindowsPhone.png" alt="Windows Phone logo" />
 </p>
-
 
 | Name                                                   | Codename          | Version     | Build Number      | Release Date | Release Name                                         |
 | :----------------------------------------------------- | :---------------: | :---------: | :---------------: | -----------: | :--------------------------------------------------- |

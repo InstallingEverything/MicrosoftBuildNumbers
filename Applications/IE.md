@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/InternetExplorer/Logo.png" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/InternetExplorer/Logo.png" alt="Internet Explorer logo" />
 </p>
 
 ## Internet Explorer Build Numbers

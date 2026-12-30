@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Microsoft.png" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Microsoft.png" alt="Microsoft Build Numbers logo" />
 </p>
 
 # Microsoft Build Numbers
@@ -69,7 +69,7 @@ A comprehensive reference of Microsoft product build and version numbers.
 
 ## Repository Status
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/InstallingEverything/MicrosoftBuildNumbers) ![GitHub last commit](https://github.com/InstallingEverything/MicrosoftBuildNumbers)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/InstallingEverything/MicrosoftBuildNumbers) ![GitHub last commit](https://img.shields.io/github/last-commit/InstallingEverything/MicrosoftBuildNumbers)
 
 
 

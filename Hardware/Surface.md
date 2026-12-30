@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Surface/MicrosoftSurface.png" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Surface/MicrosoftSurface.png" alt="Microsoft Surface logo" />
 </p>
 
 # **Surface**

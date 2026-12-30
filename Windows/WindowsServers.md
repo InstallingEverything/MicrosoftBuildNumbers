@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Windows/WindowsServer.png" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Windows/WindowsServer.png" alt="Windows Server logo" />
 </p>
-
 
 | Name                                                   | Codename           | Version | Build Number      | Release Date | Release Name                                             |
 | :----------------------------------------------------- | :----------------: | :-----: | :---------------: | -----------: | :------------------------------------------------------- |

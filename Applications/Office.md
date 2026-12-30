@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Office/Logo.png" />
+  <img src="https://github.com/InstallingEverything/MicrosoftBuildNumbers/blob/main/Images/Office/Logo.png" alt="Microsoft Office logo" />
 </p>
 
 ## Microsoft Office for Windows Build Numbers
